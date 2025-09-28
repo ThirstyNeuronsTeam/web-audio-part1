@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Web Audio API + Canvas — Bandpass Visualizer</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="ui" role="region" aria-label="Audio controls">
+    <button id="playBtn" title="Play / Pause">Play</button>
+    <div id="status" class="status">Click the play button to start (ensure <code>piano.mp3</code> is placed at the site root).</div>
+  </div>
+
+  <canvas id="viz" aria-hidden="true"></canvas>
+
+  <!-- App entry; uses ES modules -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
